@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "starter": {
+    "id": "arcade-targets",
+    "version": "0.1.0"
+  },
+  "blocks": [
+    "kit",
+    "game-state",
+    "score",
+    "round-timer",
+    "spawner",
+    "targets",
+    "hit-feedback",
+    "hud",
+    "toucher"
+  ]
+}
